@@ -1,0 +1,37 @@
+{
+  "business": "The Vape Kulture Smoke Shop",
+  "vertical": "retail",
+  "category": "Smoke shop",
+  "city": "College Park GA",
+  "slug": "the-vape-kulture-smoke-shop",
+  "art_direction": "Fresh market green; neighborhood retail clarity",
+  "theme_key": "market-green",
+  "layout_variant": 0,
+  "colors": {
+    "ink": "#142018",
+    "paper": "#F5F8F4",
+    "accent": "#16A34A",
+    "secondary": "#EAB308"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(470) 819-4774",
+    "address": "5015 Old National Hwy, College Park GA 30349",
+    "email": "Vapekulture1923@gmail.com"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
